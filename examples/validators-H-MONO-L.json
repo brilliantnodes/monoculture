@@ -1,0 +1,32 @@
+[
+ {
+  "address": "0xF3AA8973861395362fBB947a1AaA22ecAf084608",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "api_url": "http://ollama:11434"
+ },
+ {
+  "address": "0xC7cD51a8f9fe76FfDa8E17A8D7C37c08f45C953C",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "api_url": "http://ollama:11434"
+ },
+ {
+  "address": "0x9Ca42514F5330da299a9aBa4c44eFB2AB06952d2",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "api_url": "http://ollama:11434"
+ },
+ {
+  "address": "0xF778BBA9b23189C739A228439E460645d3Fb2956",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "api_url": "http://ollama:11434"
+ },
+ {
+  "address": "0x8b0a4248bd12cA262beB860c8E6be33b95e331F9",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "api_url": "http://ollama:11434"
+ }
+]

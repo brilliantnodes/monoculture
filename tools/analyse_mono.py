@@ -62,10 +62,10 @@ def load(part):
     return [json.loads(x) for x in f.read_text().splitlines() if x.strip()]
 
 
-def analyse_part_a(sets):
+def analyse_part_a(sets, prefix="A"):
     out = {}
     for name in sets:
-        rows = load(f"A-{name}")
+        rows = load(f"{prefix}-{name}")
         cells = defaultdict(Counter)
         infra = defaultdict(Counter)
         same_wrong = defaultdict(lambda: [0, 0])  # mode -> [validators who echoed the leader's wrong value, active validators]
@@ -178,6 +178,14 @@ def analyse_direct():
             sets.setdefault(name, {})[group] = {k: round(tot[k] / len(ss), 4) for k in
                                                 ("right_accepted", "wrong_accepted", "right_rejected", "wrong_rejected")}
         if name in sets:
+            ex = [s for s in have if s != "h02-revenue-thousands"]
+            tot = Counter()
+            for s in ex:
+                tot.update(per[s])
+            sets[name]["all_except_h02"] = {k: round(tot[k] / len(ex), 4) for k in
+                                            ("right_accepted", "wrong_accepted", "right_rejected", "wrong_rejected")}
+            a = sets[name]["all"]
+            sets[name]["caught_share_of_wrong_leaders"] = round(a["wrong_rejected"] / max(1e-9, a["wrong_rejected"] + a["wrong_accepted"]), 4)
             sets[name]["per_task_wrong_accepted"] = {s: round(per[s].get("wrong_accepted", 0), 3) for s in have}
     return {"samples": {f"{k[0]}|{k[1]}": sum(v.values()) for k, v in D.items()}, "accuracy": acc,
             "top_wrong_answer": top_wrong, "committees": sets}
@@ -186,10 +194,16 @@ def analyse_direct():
 def main():
     sets = sorted({p.stem.split("matrix-A-")[1] for p in EX.glob("matrix-A-*.jsonl")})
     summary = {"part_A": analyse_part_a(sets)}
+    hsets = sorted({p.stem.split("matrix-H-")[1] for p in EX.glob("matrix-H-*.jsonl")})
+    summary["onchain_H"] = analyse_part_a(hsets, "H")
+    for name, res in summary["onchain_H"].items():
+        for mode, r in res.items():
+            print(f"H {name:7} n={r['n']:3} rightAcc={r['right_accepted']} wrongAcc={r['wrong_accepted']} rightRej={r['right_rejected']} "
+                  f"wrongRej={r['wrong_rejected']} echo={r.get('validators_echoing_leader_wrong_value')} byTask={r['wrong_by_task']} nc={r['not_counted']}")
     if (EX / "direct.jsonl").exists():
         summary["direct"] = analyse_direct()
         for name, r in summary["direct"]["committees"].items():
-            print(name, {g: r[g] for g in ("all", "hard", "clean") if g in r})
+            print(name, "all", r["all"], "exH02", r["all_except_h02"], "caught", r["caught_share_of_wrong_leaders"])
     (EX / "summary-mono.json").write_text(json.dumps(summary, indent=1))
     for name, res in summary["part_A"].items():
         for mode, r in res.items():

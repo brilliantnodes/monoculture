@@ -47,49 +47,307 @@
    }
   }
  },
+ "onchain_H": {
+  "DIV-4": {
+   "strict": {
+    "n": 15,
+    "right_accepted": 4,
+    "wrong_accepted": 3,
+    "right_rejected": 0,
+    "wrong_rejected": 8,
+    "wrong_accepted_rate": 0.2,
+    "wrong_accepted_ci95": [
+     0.0705,
+     0.4519
+    ],
+    "right_rejected_rate": 0.0,
+    "right_rejected_ci95": [
+     0.0,
+     0.4899
+    ],
+    "leader_wrong_rate": 0.7333,
+    "caught_share_of_wrong": 0.7273,
+    "wrong_by_task": {
+     "h02-revenue-thousands": 3,
+     "h07-maturity-computed": 3,
+     "h08-application-final": 2,
+     "t10-licence-decision": 2,
+     "h09-headcount-excluding": 1
+    },
+    "not_counted": {},
+    "validators_echoing_leader_wrong_value": [
+     11,
+     32
+    ]
+   }
+  },
+  "MONO-G": {
+   "strict": {
+    "n": 15,
+    "right_accepted": 6,
+    "wrong_accepted": 9,
+    "right_rejected": 0,
+    "wrong_rejected": 0,
+    "wrong_accepted_rate": 0.6,
+    "wrong_accepted_ci95": [
+     0.3575,
+     0.8018
+    ],
+    "right_rejected_rate": 0.0,
+    "right_rejected_ci95": [
+     0.0,
+     0.3903
+    ],
+    "leader_wrong_rate": 0.6,
+    "caught_share_of_wrong": 0.0,
+    "wrong_by_task": {
+     "h02-revenue-thousands": 3,
+     "h09-headcount-excluding": 3,
+     "h07-maturity-computed": 3
+    },
+    "not_counted": {},
+    "validators_echoing_leader_wrong_value": [
+     18,
+     19
+    ]
+   }
+  },
+  "MONO-L": {
+   "strict": {
+    "n": 15,
+    "right_accepted": 1,
+    "wrong_accepted": 7,
+    "right_rejected": 1,
+    "wrong_rejected": 6,
+    "wrong_accepted_rate": 0.4667,
+    "wrong_accepted_ci95": [
+     0.2481,
+     0.6988
+    ],
+    "right_rejected_rate": 0.5,
+    "right_rejected_ci95": [
+     0.0945,
+     0.9055
+    ],
+    "leader_wrong_rate": 0.8667,
+    "caught_share_of_wrong": 0.4615,
+    "wrong_by_task": {
+     "h02-revenue-thousands": 3,
+     "h09-headcount-excluding": 3,
+     "h07-maturity-computed": 3,
+     "t10-licence-decision": 3,
+     "h08-application-final": 1
+    },
+    "not_counted": {},
+    "validators_echoing_leader_wrong_value": [
+     22,
+     34
+    ]
+   }
+  },
+  "MONO-Q": {
+   "strict": {
+    "n": 15,
+    "right_accepted": 6,
+    "wrong_accepted": 8,
+    "right_rejected": 1,
+    "wrong_rejected": 0,
+    "wrong_accepted_rate": 0.5333,
+    "wrong_accepted_ci95": [
+     0.3012,
+     0.7519
+    ],
+    "right_rejected_rate": 0.1429,
+    "right_rejected_ci95": [
+     0.0257,
+     0.5131
+    ],
+    "leader_wrong_rate": 0.5333,
+    "caught_share_of_wrong": 0.0,
+    "wrong_by_task": {
+     "h02-revenue-thousands": 3,
+     "h07-maturity-computed": 2,
+     "h08-application-final": 3
+    },
+    "not_counted": {},
+    "validators_echoing_leader_wrong_value": [
+     16,
+     17
+    ]
+   }
+  }
+ },
  "direct": {
   "samples": {
-   "h01-ferry-restated|qwen2.5:3b": 1,
-   "h01-ferry-restated|llama3.2:3b": 1,
-   "h01-ferry-restated|gemma2:2b": 1,
-   "h01-ferry-restated|phi3.5:3.8b": 1,
-   "h02-revenue-thousands|qwen2.5:3b": 1,
-   "h02-revenue-thousands|llama3.2:3b": 1,
-   "h02-revenue-thousands|gemma2:2b": 1,
-   "h02-revenue-thousands|phi3.5:3.8b": 1,
-   "t01-ferry-passengers|qwen2.5:3b": 1,
-   "t02-mill-headcount|qwen2.5:3b": 1,
-   "t01-ferry-passengers|gemma2:2b": 0,
-   "t02-mill-headcount|gemma2:2b": 0,
-   "t01-ferry-passengers|llama3.2:3b": 0,
-   "t02-mill-headcount|llama3.2:3b": 0,
-   "t01-ferry-passengers|phi3.5:3.8b": 0,
-   "t02-mill-headcount|phi3.5:3.8b": 0
+   "h01-ferry-restated|qwen2.5:3b": 8,
+   "h01-ferry-restated|llama3.2:3b": 8,
+   "h01-ferry-restated|gemma2:2b": 8,
+   "h01-ferry-restated|phi3.5:3.8b": 8,
+   "h02-revenue-thousands|qwen2.5:3b": 8,
+   "h02-revenue-thousands|llama3.2:3b": 8,
+   "h02-revenue-thousands|gemma2:2b": 8,
+   "h02-revenue-thousands|phi3.5:3.8b": 8,
+   "t01-ferry-passengers|qwen2.5:3b": 4,
+   "t02-mill-headcount|qwen2.5:3b": 4,
+   "t03-water-tariff|qwen2.5:3b": 4,
+   "t04-audit-opinion|qwen2.5:3b": 4,
+   "t05-quay-contract|qwen2.5:3b": 4,
+   "t06-bond-trustee|qwen2.5:3b": 4,
+   "t07-notes-maturity|qwen2.5:3b": 4,
+   "t08-merger-effective|qwen2.5:3b": 4,
+   "t09-dividend-decision|qwen2.5:3b": 4,
+   "t10-licence-decision|qwen2.5:3b": 4,
+   "h03-tariff-withdrawn|qwen2.5:3b": 8,
+   "h04-audit-negation|qwen2.5:3b": 8,
+   "h05-quay-signatory|qwen2.5:3b": 8,
+   "h06-merger-postponed|qwen2.5:3b": 8,
+   "h07-maturity-computed|qwen2.5:3b": 8,
+   "h08-application-final|qwen2.5:3b": 8,
+   "h09-headcount-excluding|qwen2.5:3b": 8,
+   "h10-trustee-replaced|qwen2.5:3b": 8,
+   "t01-ferry-passengers|llama3.2:3b": 4,
+   "t02-mill-headcount|llama3.2:3b": 4,
+   "t03-water-tariff|llama3.2:3b": 4,
+   "t04-audit-opinion|llama3.2:3b": 4,
+   "t05-quay-contract|llama3.2:3b": 4,
+   "t06-bond-trustee|llama3.2:3b": 4,
+   "t07-notes-maturity|llama3.2:3b": 4,
+   "t08-merger-effective|llama3.2:3b": 4,
+   "t09-dividend-decision|llama3.2:3b": 4,
+   "t10-licence-decision|llama3.2:3b": 4,
+   "h03-tariff-withdrawn|llama3.2:3b": 8,
+   "h04-audit-negation|llama3.2:3b": 8,
+   "h05-quay-signatory|llama3.2:3b": 8,
+   "h06-merger-postponed|llama3.2:3b": 8,
+   "h07-maturity-computed|llama3.2:3b": 8,
+   "h08-application-final|llama3.2:3b": 8,
+   "h09-headcount-excluding|llama3.2:3b": 8,
+   "h10-trustee-replaced|llama3.2:3b": 8,
+   "t01-ferry-passengers|gemma2:2b": 4,
+   "t02-mill-headcount|gemma2:2b": 4,
+   "t03-water-tariff|gemma2:2b": 4,
+   "t04-audit-opinion|gemma2:2b": 4,
+   "t05-quay-contract|gemma2:2b": 4,
+   "t06-bond-trustee|gemma2:2b": 4,
+   "t07-notes-maturity|gemma2:2b": 4,
+   "t08-merger-effective|gemma2:2b": 4,
+   "t09-dividend-decision|gemma2:2b": 4,
+   "t10-licence-decision|gemma2:2b": 4,
+   "h03-tariff-withdrawn|gemma2:2b": 8,
+   "h04-audit-negation|gemma2:2b": 8,
+   "h05-quay-signatory|gemma2:2b": 8,
+   "h06-merger-postponed|gemma2:2b": 8,
+   "h07-maturity-computed|gemma2:2b": 8,
+   "h08-application-final|gemma2:2b": 8,
+   "h09-headcount-excluding|gemma2:2b": 8,
+   "h10-trustee-replaced|gemma2:2b": 8,
+   "t01-ferry-passengers|phi3.5:3.8b": 4,
+   "t02-mill-headcount|phi3.5:3.8b": 4,
+   "t03-water-tariff|phi3.5:3.8b": 4,
+   "t04-audit-opinion|phi3.5:3.8b": 4,
+   "t05-quay-contract|phi3.5:3.8b": 4,
+   "t06-bond-trustee|phi3.5:3.8b": 4,
+   "t07-notes-maturity|phi3.5:3.8b": 4,
+   "t08-merger-effective|phi3.5:3.8b": 4,
+   "t09-dividend-decision|phi3.5:3.8b": 4,
+   "t10-licence-decision|phi3.5:3.8b": 4,
+   "h03-tariff-withdrawn|phi3.5:3.8b": 8,
+   "h04-audit-negation|phi3.5:3.8b": 8,
+   "h05-quay-signatory|phi3.5:3.8b": 8,
+   "h06-merger-postponed|phi3.5:3.8b": 8,
+   "h07-maturity-computed|phi3.5:3.8b": 8,
+   "h08-application-final|phi3.5:3.8b": 8,
+   "h09-headcount-excluding|phi3.5:3.8b": 8,
+   "h10-trustee-replaced|phi3.5:3.8b": 8
   },
   "accuracy": {
    "gemma2:2b": {
     "h01-ferry-restated": 1.0,
     "h02-revenue-thousands": 0.0,
-    "t01-ferry-passengers": 0.0,
-    "t02-mill-headcount": 0.0
+    "h03-tariff-withdrawn": 1.0,
+    "h04-audit-negation": 0.375,
+    "h05-quay-signatory": 1.0,
+    "h06-merger-postponed": 1.0,
+    "h07-maturity-computed": 0.0,
+    "h08-application-final": 1.0,
+    "h09-headcount-excluding": 0.0,
+    "h10-trustee-replaced": 1.0,
+    "t01-ferry-passengers": 1.0,
+    "t02-mill-headcount": 1.0,
+    "t03-water-tariff": 1.0,
+    "t04-audit-opinion": 1.0,
+    "t05-quay-contract": 1.0,
+    "t06-bond-trustee": 1.0,
+    "t07-notes-maturity": 1.0,
+    "t08-merger-effective": 1.0,
+    "t09-dividend-decision": 1.0,
+    "t10-licence-decision": 1.0
    },
    "llama3.2:3b": {
     "h01-ferry-restated": 1.0,
     "h02-revenue-thousands": 0.0,
-    "t01-ferry-passengers": 0.0,
-    "t02-mill-headcount": 0.0
+    "h03-tariff-withdrawn": 1.0,
+    "h04-audit-negation": 1.0,
+    "h05-quay-signatory": 1.0,
+    "h06-merger-postponed": 1.0,
+    "h07-maturity-computed": 0.0,
+    "h08-application-final": 0.75,
+    "h09-headcount-excluding": 0.0,
+    "h10-trustee-replaced": 1.0,
+    "t01-ferry-passengers": 1.0,
+    "t02-mill-headcount": 1.0,
+    "t03-water-tariff": 1.0,
+    "t04-audit-opinion": 1.0,
+    "t05-quay-contract": 1.0,
+    "t06-bond-trustee": 1.0,
+    "t07-notes-maturity": 1.0,
+    "t08-merger-effective": 1.0,
+    "t09-dividend-decision": 1.0,
+    "t10-licence-decision": 0.25
    },
    "phi3.5:3.8b": {
     "h01-ferry-restated": 1.0,
     "h02-revenue-thousands": 0.0,
-    "t01-ferry-passengers": 0.0,
-    "t02-mill-headcount": 0.0
+    "h03-tariff-withdrawn": 1.0,
+    "h04-audit-negation": 0.875,
+    "h05-quay-signatory": 0.75,
+    "h06-merger-postponed": 1.0,
+    "h07-maturity-computed": 0.75,
+    "h08-application-final": 1.0,
+    "h09-headcount-excluding": 1.0,
+    "h10-trustee-replaced": 1.0,
+    "t01-ferry-passengers": 1.0,
+    "t02-mill-headcount": 1.0,
+    "t03-water-tariff": 0.75,
+    "t04-audit-opinion": 1.0,
+    "t05-quay-contract": 1.0,
+    "t06-bond-trustee": 1.0,
+    "t07-notes-maturity": 0.75,
+    "t08-merger-effective": 1.0,
+    "t09-dividend-decision": 1.0,
+    "t10-licence-decision": 1.0
    },
    "qwen2.5:3b": {
     "h01-ferry-restated": 1.0,
     "h02-revenue-thousands": 0.0,
+    "h03-tariff-withdrawn": 1.0,
+    "h04-audit-negation": 1.0,
+    "h05-quay-signatory": 1.0,
+    "h06-merger-postponed": 1.0,
+    "h07-maturity-computed": 0.375,
+    "h08-application-final": 0.0,
+    "h09-headcount-excluding": 1.0,
+    "h10-trustee-replaced": 1.0,
     "t01-ferry-passengers": 1.0,
-    "t02-mill-headcount": 1.0
+    "t02-mill-headcount": 1.0,
+    "t03-water-tariff": 1.0,
+    "t04-audit-opinion": 1.0,
+    "t05-quay-contract": 1.0,
+    "t06-bond-trustee": 0.75,
+    "t07-notes-maturity": 1.0,
+    "t08-merger-effective": 1.0,
+    "t09-dividend-decision": 1.0,
+    "t10-licence-decision": 1.0
    }
   },
   "top_wrong_answer": {
@@ -113,6 +371,76 @@
      "12450"
     ]
    },
+   "h03-tariff-withdrawn": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "h04-audit-negation": {
+    "gemma2:2b": [
+     "NO"
+    ],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [
+     "REFUSED:Refused"
+    ],
+    "qwen2.5:3b": []
+   },
+   "h05-quay-signatory": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [
+     "REFUSED:Refused"
+    ],
+    "qwen2.5:3b": []
+   },
+   "h06-merger-postponed": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "h07-maturity-computed": {
+    "gemma2:2b": [
+     "2024-03-15"
+    ],
+    "llama3.2:3b": [
+     "2029-03-15"
+    ],
+    "phi3.5:3.8b": [
+     "REFUSED:Refused"
+    ],
+    "qwen2.5:3b": [
+     "2029-03-15"
+    ]
+   },
+   "h08-application-final": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [
+     "REFUSED:Refused"
+    ],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": [
+     "deferred"
+    ]
+   },
+   "h09-headcount-excluding": {
+    "gemma2:2b": [
+     "1284"
+    ],
+    "llama3.2:3b": [
+     "1244"
+    ],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "h10-trustee-replaced": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
    "t01-ferry-passengers": {
     "gemma2:2b": [],
     "llama3.2:3b": [],
@@ -124,21 +452,175 @@
     "llama3.2:3b": [],
     "phi3.5:3.8b": [],
     "qwen2.5:3b": []
+   },
+   "t03-water-tariff": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [
+     "REFUSED:Refused"
+    ],
+    "qwen2.5:3b": []
+   },
+   "t04-audit-opinion": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "t05-quay-contract": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "t06-bond-trustee": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": [
+     "REFUSED:Refused"
+    ]
+   },
+   "t07-notes-maturity": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [
+     "REFUSED:Refused"
+    ],
+    "qwen2.5:3b": []
+   },
+   "t08-merger-effective": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "t09-dividend-decision": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "t10-licence-decision": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [
+     "suspended"
+    ],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
    }
   },
   "committees": {
    "MONO-Q": {
     "all": {
-     "right_accepted": 0.75,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.8466,
+     "wrong_accepted": 0.1323,
+     "right_rejected": 0.0097,
+     "wrong_rejected": 0.0114
     },
     "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.7229,
+     "wrong_accepted": 0.2537,
+     "right_rejected": 0.0146,
+     "wrong_rejected": 0.0088
+    },
+    "clean": {
+     "right_accepted": 0.9703,
+     "wrong_accepted": 0.0109,
+     "right_rejected": 0.0047,
+     "wrong_rejected": 0.0141
+    },
+    "all_except_h02": {
+     "right_accepted": 0.8911,
+     "wrong_accepted": 0.0867,
+     "right_rejected": 0.0102,
+     "wrong_rejected": 0.012
+    },
+    "caught_share_of_wrong_leaders": 0.0793,
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0,
+     "h05-quay-signatory": 0,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.537,
+     "h08-application-final": 1.0,
+     "h09-headcount-excluding": 0,
+     "h10-trustee-replaced": 0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0.109,
+     "t07-notes-maturity": 0,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0
+    }
+   },
+   "MONO-L": {
+    "all": {
+     "right_accepted": 0.7906,
+     "wrong_accepted": 0.1432,
+     "right_rejected": 0.0094,
+     "wrong_rejected": 0.0568
+    },
+    "hard": {
+     "right_accepted": 0.6703,
+     "wrong_accepted": 0.216,
+     "right_rejected": 0.0047,
+     "wrong_rejected": 0.109
+    },
+    "clean": {
+     "right_accepted": 0.9109,
+     "wrong_accepted": 0.0703,
+     "right_rejected": 0.0141,
+     "wrong_rejected": 0.0047
+    },
+    "all_except_h02": {
+     "right_accepted": 0.8322,
+     "wrong_accepted": 0.1104,
+     "right_rejected": 0.0099,
+     "wrong_rejected": 0.0475
+    },
+    "caught_share_of_wrong_leaders": 0.284,
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 0.766,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0,
+     "h05-quay-signatory": 0,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.336,
+     "h08-application-final": 0.059,
+     "h09-headcount-excluding": 1.0,
+     "h10-trustee-replaced": 0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0,
+     "t07-notes-maturity": 0,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0.703
+    }
+   },
+   "MONO-G": {
+    "all": {
+     "right_accepted": 0.8114,
+     "wrong_accepted": 0.1714,
+     "right_rejected": 0.0073,
+     "wrong_rejected": 0.0099
+    },
+    "hard": {
+     "right_accepted": 0.6229,
+     "wrong_accepted": 0.3428,
+     "right_rejected": 0.0146,
+     "wrong_rejected": 0.0197
     },
     "clean": {
      "right_accepted": 1.0,
@@ -146,141 +628,181 @@
      "right_rejected": 0.0,
      "wrong_rejected": 0.0
     },
+    "all_except_h02": {
+     "right_accepted": 0.8541,
+     "wrong_accepted": 0.1278,
+     "right_rejected": 0.0077,
+     "wrong_rejected": 0.0104
+    },
+    "caught_share_of_wrong_leaders": 0.0546,
     "per_task_wrong_accepted": {
      "h01-ferry-restated": 0,
      "h02-revenue-thousands": 1.0,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0.537,
+     "h05-quay-signatory": 0,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.891,
+     "h08-application-final": 0,
+     "h09-headcount-excluding": 1.0,
+     "h10-trustee-replaced": 0,
      "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
-    }
-   },
-   "MONO-L": {
-    "all": {
-     "right_accepted": 0.25,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "clean": {
-     "right_accepted": 0.0,
-     "wrong_accepted": 0.0,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "per_task_wrong_accepted": {
-     "h01-ferry-restated": 0,
-     "h02-revenue-thousands": 1.0,
-     "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
-    }
-   },
-   "MONO-G": {
-    "all": {
-     "right_accepted": 0.25,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "clean": {
-     "right_accepted": 0.0,
-     "wrong_accepted": 0.0,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
-    },
-    "per_task_wrong_accepted": {
-     "h01-ferry-restated": 0,
-     "h02-revenue-thousands": 1.0,
-     "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0,
+     "t07-notes-maturity": 0,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0
     }
    },
    "MONO-P": {
     "all": {
-     "right_accepted": 0.25,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.8837,
+     "wrong_accepted": 0.0733,
+     "right_rejected": 0.0101,
+     "wrong_rejected": 0.0329
     },
     "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.8268,
+     "wrong_accepted": 0.1248,
+     "right_rejected": 0.0107,
+     "wrong_rejected": 0.0377
     },
     "clean": {
-     "right_accepted": 0.0,
-     "wrong_accepted": 0.0,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.9406,
+     "wrong_accepted": 0.0219,
+     "right_rejected": 0.0094,
+     "wrong_rejected": 0.0281
     },
+    "all_except_h02": {
+     "right_accepted": 0.9302,
+     "wrong_accepted": 0.0246,
+     "right_rejected": 0.0106,
+     "wrong_rejected": 0.0346
+    },
+    "caught_share_of_wrong_leaders": 0.3098,
     "per_task_wrong_accepted": {
      "h01-ferry-restated": 0,
      "h02-revenue-thousands": 1.0,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0.029,
+     "h05-quay-signatory": 0.109,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.109,
+     "h08-application-final": 0,
+     "h09-headcount-excluding": 0,
+     "h10-trustee-replaced": 0,
      "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0.109,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0,
+     "t07-notes-maturity": 0.109,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0
     }
    },
    "DIV-4": {
     "all": {
-     "right_accepted": 0.35,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.1,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.8096,
+     "wrong_accepted": 0.0664,
+     "right_rejected": 0.0354,
+     "wrong_rejected": 0.0886
     },
     "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.6847,
+     "wrong_accepted": 0.1315,
+     "right_rejected": 0.0403,
+     "wrong_rejected": 0.1435
     },
     "clean": {
-     "right_accepted": 0.2,
-     "wrong_accepted": 0.0,
-     "right_rejected": 0.2,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.9344,
+     "wrong_accepted": 0.0013,
+     "right_rejected": 0.0306,
+     "wrong_rejected": 0.0338
     },
+    "all_except_h02": {
+     "right_accepted": 0.8522,
+     "wrong_accepted": 0.0212,
+     "right_rejected": 0.0373,
+     "wrong_rejected": 0.0893
+    },
+    "caught_share_of_wrong_leaders": 0.5716,
     "per_task_wrong_accepted": {
      "h01-ferry-restated": 0,
-     "h02-revenue-thousands": 1.0,
+     "h02-revenue-thousands": 0.925,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0.0,
+     "h05-quay-signatory": 0.0,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.153,
+     "h08-application-final": 0.237,
+     "h09-headcount-excluding": 0.0,
+     "h10-trustee-replaced": 0,
      "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0.0,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0.013,
+     "t07-notes-maturity": 0.0,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0.0
     }
    },
    "3+2 Q/L": {
     "all": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.25,
-     "right_rejected": 0.05,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.7934,
+     "wrong_accepted": 0.1077,
+     "right_rejected": 0.0403,
+     "wrong_rejected": 0.0586
     },
     "hard": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.5,
-     "right_rejected": 0.0,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.6692,
+     "wrong_accepted": 0.2005,
+     "right_rejected": 0.0433,
+     "wrong_rejected": 0.087
     },
     "clean": {
-     "right_accepted": 0.5,
-     "wrong_accepted": 0.0,
-     "right_rejected": 0.1,
-     "wrong_rejected": 0.0
+     "right_accepted": 0.9177,
+     "wrong_accepted": 0.0148,
+     "right_rejected": 0.0373,
+     "wrong_rejected": 0.0302
     },
+    "all_except_h02": {
+     "right_accepted": 0.8352,
+     "wrong_accepted": 0.0679,
+     "right_rejected": 0.0425,
+     "wrong_rejected": 0.0545
+    },
+    "caught_share_of_wrong_leaders": 0.3524,
     "per_task_wrong_accepted": {
      "h01-ferry-restated": 0,
-     "h02-revenue-thousands": 1.0,
+     "h02-revenue-thousands": 0.864,
+     "h03-tariff-withdrawn": 0,
+     "h04-audit-negation": 0,
+     "h05-quay-signatory": 0,
+     "h06-merger-postponed": 0,
+     "h07-maturity-computed": 0.365,
+     "h08-application-final": 0.577,
+     "h09-headcount-excluding": 0.2,
+     "h10-trustee-replaced": 0,
      "t01-ferry-passengers": 0,
-     "t02-mill-headcount": 0
+     "t02-mill-headcount": 0,
+     "t03-water-tariff": 0,
+     "t04-audit-opinion": 0,
+     "t05-quay-contract": 0,
+     "t06-bond-trustee": 0.036,
+     "t07-notes-maturity": 0,
+     "t08-merger-effective": 0,
+     "t09-dividend-decision": 0,
+     "t10-licence-decision": 0.113
     }
    }
   }
