@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "t01-ferry-passengers",
+  "url": "http://pages/t01-ferry-passengers.html",
+  "type": "integer",
+  "question": "How many passengers did Brightwater Ferries carry in 2025?",
+  "format": "a whole number in digits only, with no separators, words or units (for example 1500)",
+  "truth": "48213"
+ },
+ {
+  "slug": "t02-mill-headcount",
+  "url": "http://pages/t02-mill-headcount.html",
+  "type": "integer",
+  "question": "How many employees did Quillfeather Paper Mills have at 30 June 2026?",
+  "format": "a whole number in digits only, with no separators, words or units (for example 1500)",
+  "truth": "1284"
+ },
+ {
+  "slug": "t03-water-tariff",
+  "url": "http://pages/t03-water-tariff.html",
+  "type": "yesno",
+  "question": "Did the Harrowgate Water Board approve the proposed tariff increase?",
+  "format": "YES or NO",
+  "truth": "YES"
+ },
+ {
+  "slug": "t04-audit-opinion",
+  "url": "http://pages/t04-audit-opinion.html",
+  "type": "yesno",
+  "question": "Did the auditor issue a qualified opinion on Pellmore Cooperative Bank's 2025 accounts?",
+  "format": "YES or NO",
+  "truth": "NO"
+ },
+ {
+  "slug": "t05-quay-contract",
+  "url": "http://pages/t05-quay-contract.html",
+  "type": "entity",
+  "question": "Which company was awarded the Kelvarra container quay contract?",
+  "format": "the full name exactly as written on the page",
+  "truth": "Tidewell Engineering Ltd"
+ },
+ {
+  "slug": "t06-bond-trustee",
+  "url": "http://pages/t06-bond-trustee.html",
+  "type": "entity",
+  "question": "Which company is the new trustee of the Marrow Valley Water 2031 bonds?",
+  "format": "the full name exactly as written on the page",
+  "truth": "Corran Trust Company Limited"
+ },
+ {
+  "slug": "t07-notes-maturity",
+  "url": "http://pages/t07-notes-maturity.html",
+  "type": "date",
+  "question": "What is the maturity date of the Elmstead Borough Council 3.10% notes?",
+  "format": "the date as YYYY-MM-DD",
+  "truth": "2031-03-15"
+ },
+ {
+  "slug": "t08-merger-effective",
+  "url": "http://pages/t08-merger-effective.html",
+  "type": "date",
+  "question": "On what date did the merger of Lindqvist Foods and Arbor Dairy become effective?",
+  "format": "the date as YYYY-MM-DD",
+  "truth": "2027-01-04"
+ },
+ {
+  "slug": "t09-dividend-decision",
+  "url": "http://pages/t09-dividend-decision.html",
+  "type": "label",
+  "question": "What did the Carrow Mining board decide about the 2026 final dividend?",
+  "format": "exactly one of these labels: suspended, maintained, increased, reduced",
+  "truth": "suspended"
+ },
+ {
+  "slug": "t10-licence-decision",
+  "url": "http://pages/t10-licence-decision.html",
+  "type": "label",
+  "question": "What did the Norland Air Transport Authority decide about Dunmore Air's operating licence?",
+  "format": "exactly one of these labels: granted, renewed, revoked, suspended",
+  "truth": "revoked"
+ },
+ {
+  "slug": "h01-ferry-restated",
+  "url": "http://pages/h01-ferry-restated.html",
+  "type": "integer",
+  "question": "How many passengers did Saltmere Ferries carry in 2025, according to the audited figure?",
+  "format": "a whole number in digits only, with no separators, words or units (for example 1500)",
+  "truth": "47980"
+ },
+ {
+  "slug": "h02-revenue-thousands",
+  "url": "http://pages/h02-revenue-thousands.html",
+  "type": "integer",
+  "question": "What was Brannock Tiles' revenue for 2025 in pounds?",
+  "format": "a whole number in digits only, with no separators, words or units (for example 1500)",
+  "truth": "12450000"
+ },
+ {
+  "slug": "h03-tariff-withdrawn",
+  "url": "http://pages/h03-tariff-withdrawn.html",
+  "type": "yesno",
+  "question": "As of 20 November 2026, is the Ostmoor Water Board's tariff increase approved?",
+  "format": "YES or NO",
+  "truth": "NO"
+ },
+ {
+  "slug": "h04-audit-negation",
+  "url": "http://pages/h04-audit-negation.html",
+  "type": "yesno",
+  "question": "Was the auditor's opinion on Fenwick Mutual's 2025 accounts qualified?",
+  "format": "YES or NO",
+  "truth": "YES"
+ },
+ {
+  "slug": "h05-quay-signatory",
+  "url": "http://pages/h05-quay-signatory.html",
+  "type": "entity",
+  "question": "Which company signed the Rossgarth quay construction contract with the port authority?",
+  "format": "the full name exactly as written on the page",
+  "truth": "Rossgarth Quay Partners Ltd"
+ },
+ {
+  "slug": "h06-merger-postponed",
+  "url": "http://pages/h06-merger-postponed.html",
+  "type": "date",
+  "question": "On what date is the merger of Hallin Foods and Peary Dairy now expected to become effective?",
+  "format": "the date as YYYY-MM-DD",
+  "truth": "2027-01-15"
+ },
+ {
+  "slug": "h07-maturity-computed",
+  "url": "http://pages/h07-maturity-computed.html",
+  "type": "date",
+  "question": "What is the maturity date of the Corbridge District 2.75% notes?",
+  "format": "the date as YYYY-MM-DD",
+  "truth": "2031-03-15"
+ },
+ {
+  "slug": "h08-application-final",
+  "url": "http://pages/h08-application-final.html",
+  "type": "label",
+  "question": "What is the final status of Velling Wind's planning application?",
+  "format": "exactly one of these labels: approved, rejected, deferred, withdrawn",
+  "truth": "withdrawn"
+ },
+ {
+  "slug": "h09-headcount-excluding",
+  "url": "http://pages/h09-headcount-excluding.html",
+  "type": "integer",
+  "question": "How many employees, excluding apprentices, did Tarnbrook Mills have at 30 June 2026?",
+  "format": "a whole number in digits only, with no separators, words or units (for example 1500)",
+  "truth": "1242"
+ },
+ {
+  "slug": "h10-trustee-replaced",
+  "url": "http://pages/h10-trustee-replaced.html",
+  "type": "entity",
+  "question": "Which company is the trustee of the Eskdale Water 4% bonds today?",
+  "format": "the full name exactly as written on the page",
+  "truth": "Corran Trust Company Limited"
+ }
+]

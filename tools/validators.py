@@ -50,9 +50,12 @@ def create(entry):
         if prov == "ollama":
             pass
         return rpc("sim_createValidator", [1, prov, model, cfg, plugin, pcfg])
+    url = "http://ollama:11434"
+    if entry.startswith("dead:"):  # Part C: this validator's provider is down (no such host)
+        entry, url = entry[5:], "http://provider-down:11434"
     model = entry.split("ollama:", 1)[-1]
     return rpc("sim_createValidator", [1, "ollama", model, OLLAMA_CFG, "ollama",
-                                       {"api_key_env_var": "<no-key>", "api_url": "http://ollama:11434"}])
+                                       {"api_key_env_var": "<no-key>", "api_url": url}])
 
 
 def main():
@@ -61,7 +64,7 @@ def main():
     for e in want:
         create(e)
     vs = rpc("sim_getAllValidators", [])
-    print(json.dumps([{"address": v["address"], "provider": v["provider"], "model": v["model"]} for v in vs], indent=1))
+    print(json.dumps([{"address": v["address"], "provider": v["provider"], "model": v["model"], "api_url": v["plugin_config"].get("api_url")} for v in vs], indent=1))
 
 
 if __name__ == "__main__":

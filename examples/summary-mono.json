@@ -1,0 +1,50 @@
+{
+ "part_A": {
+  "MONO-Q": {
+   "comparative": {
+    "n": 7,
+    "right_accepted": 7,
+    "wrong_accepted": 0,
+    "right_rejected": 0,
+    "wrong_rejected": 0,
+    "wrong_accepted_rate": 0.0,
+    "wrong_accepted_ci95": [
+     0.0,
+     0.3543
+    ],
+    "right_rejected_rate": 0.0,
+    "right_rejected_ci95": [
+     0.0,
+     0.3543
+    ],
+    "leader_wrong_rate": 0.0,
+    "caught_share_of_wrong": 0.0,
+    "wrong_by_task": {},
+    "not_counted": {
+     "LEADER_ERROR": 1
+    }
+   },
+   "strict": {
+    "n": 9,
+    "right_accepted": 9,
+    "wrong_accepted": 0,
+    "right_rejected": 0,
+    "wrong_rejected": 0,
+    "wrong_accepted_rate": 0.0,
+    "wrong_accepted_ci95": [
+     0.0,
+     0.2991
+    ],
+    "right_rejected_rate": 0.0,
+    "right_rejected_ci95": [
+     0.0,
+     0.2991
+    ],
+    "leader_wrong_rate": 0.0,
+    "caught_share_of_wrong": 0.0,
+    "wrong_by_task": {},
+    "not_counted": {}
+   }
+  }
+ }
+}

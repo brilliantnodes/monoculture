@@ -174,6 +174,9 @@ TASKS = [
     },
 ]
 
+# Monoculture: the harder pages join the task list (the runner picks them with --slugs)
+from study.hard_tasks import HARD  # noqa: E402
+TASKS = TASKS + HARD
 BY_SLUG = {t["slug"]: t for t in TASKS}
 
 

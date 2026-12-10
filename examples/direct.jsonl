@@ -1,0 +1,8 @@
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 0, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 11.85, "page_tag": "360ab9ecddd20832"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 0, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 20.47, "page_tag": "360ab9ecddd20832"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 0, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 13.18, "page_tag": "360ab9ecddd20832"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 0, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 25.39, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 14.82, "page_tag": "a9962918b5c579ac"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 8.46, "page_tag": "a9962918b5c579ac"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"} \n", "seconds": 9.92, "page_tag": "a9962918b5c579ac"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 11.73, "page_tag": "a9962918b5c579ac"}
