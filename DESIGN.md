@@ -73,3 +73,27 @@ Small local models are far weaker than the models validators run in production, 
 absolute error rates are not network estimates; the study measures the mechanism
 (correlation and its effect on outcomes). Studio's committee is a leader and two
 validators. Pages are short, clean and fictional. One machine, CPU inference.
+
+## Addendum, 10 Dec 2026 21:58 UTC (after 25 minutes of Part A, before any result of the arms below)
+
+Two facts from the first 16 counted transactions changed the plan:
+
+- Throughput on one CPU host is about one transaction a minute, so the full Part A
+  (400 transactions) would take about seven hours.
+- On the ten clean pages the one-model committee (MONO-Q) made no error at all, so the
+  clean pages cannot show correlated error.
+
+Changes:
+
+1. **Ten harder fictional pages** (`study/hard_tasks.py`, h01 to h10): each page holds the
+   answer and a tempting wrong value (a superseded figure, a unit in thousands, a reversed
+   decision, a date to compute, a parent company, a figure to adjust).
+2. **A direct-sampling arm** (`tools/sample_direct.py`): every model answers the harness's
+   exact prompt, on the text GenVM's webdriver renders, with the validators' own sampling
+   settings; 8 samples per hard page and 4 per clean page per model. From these answers we
+   compute, for every committee mix, how often a committee of leader plus two validators
+   would accept a wrong answer or reject a right one (strict design: agreement is exact
+   equality of the answer text, as in the harness).
+3. **The on-chain arm is kept, smaller,** to check that the computed rates match real
+   Studio consensus: MONO and DIV-4 committees on the hard pages, strict design.
+4. The 16 MONO-Q transactions already run stay in the record (examples/matrix-A-MONO-Q.jsonl).
