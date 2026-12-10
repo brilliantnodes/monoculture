@@ -6,3 +6,475 @@
 {"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 8.46, "page_tag": "a9962918b5c579ac"}
 {"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"} \n", "seconds": 9.92, "page_tag": "a9962918b5c579ac"}
 {"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 0, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 11.73, "page_tag": "a9962918b5c579ac"}
+{"slug": "t01-ferry-passengers", "model": "qwen2.5:3b", "i": 0, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 15.27, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "qwen2.5:3b", "i": 0, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 10.05, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "qwen2.5:3b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.87, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "qwen2.5:3b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.78, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "qwen2.5:3b", "i": 0, "answer": "Tidewell Engineering Ltd", "raw": "{\"answer\": \"Tidewell Engineering Ltd\"}", "seconds": 10.61, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "qwen2.5:3b", "i": 0, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"\"}", "seconds": 9.7, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "qwen2.5:3b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 10.01, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "qwen2.5:3b", "i": 0, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 9.52, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "qwen2.5:3b", "i": 0, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.26, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "qwen2.5:3b", "i": 0, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 8.51, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.84, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.82, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 0, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.77, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 0, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.55, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 8.74, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 0, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.41, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 0, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 8.65, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.38, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "qwen2.5:3b", "i": 1, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 10.03, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "qwen2.5:3b", "i": 1, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.28, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "qwen2.5:3b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.15, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "qwen2.5:3b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.81, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "qwen2.5:3b", "i": 1, "answer": "Tidewell Engineering Ltd", "raw": "{\"answer\": \"Tidewell Engineering Ltd\"}", "seconds": 9.43, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "qwen2.5:3b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.5, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "qwen2.5:3b", "i": 1, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 9.22, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "qwen2.5:3b", "i": 1, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 9.08, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "qwen2.5:3b", "i": 1, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.01, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "qwen2.5:3b", "i": 1, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 8.77, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 1, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.29, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 1, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.62, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.09, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.76, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 1, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.06, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 1, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.62, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 1, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 8.62, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 1, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.12, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 1, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 8.76, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.61, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "qwen2.5:3b", "i": 2, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 10.58, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "qwen2.5:3b", "i": 2, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.53, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "qwen2.5:3b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.03, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "qwen2.5:3b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.07, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "qwen2.5:3b", "i": 2, "answer": "Tidewell Engineering Ltd", "raw": "{\"answer\": \"Tidewell Engineering Ltd\"}", "seconds": 9.48, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "qwen2.5:3b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.64, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "qwen2.5:3b", "i": 2, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 9.6, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "qwen2.5:3b", "i": 2, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 9.08, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "qwen2.5:3b", "i": 2, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.49, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "qwen2.5:3b", "i": 2, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 8.93, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 2, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.64, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 2, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.48, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.18, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.05, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 2, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.39, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 2, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 9.1, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 2, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 8.74, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 2, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.48, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 2, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 9.07, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.89, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "qwen2.5:3b", "i": 3, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 10.61, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "qwen2.5:3b", "i": 3, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.81, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "qwen2.5:3b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.78, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "qwen2.5:3b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.36, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "qwen2.5:3b", "i": 3, "answer": "Tidewell Engineering Ltd", "raw": "{\"answer\": \"Tidewell Engineering Ltd\"}", "seconds": 9.82, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "qwen2.5:3b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.84, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "qwen2.5:3b", "i": 3, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 10.0, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "qwen2.5:3b", "i": 3, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 9.66, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "qwen2.5:3b", "i": 3, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.72, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "qwen2.5:3b", "i": 3, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 8.98, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 3, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.43, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 3, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.46, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.03, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.21, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 3, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.31, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 3, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.86, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 3, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 8.88, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 3, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.4, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 3, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 9.1, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.84, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 4, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.2, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 4, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.58, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 4, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.06, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 4, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.06, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 4, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.97, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 4, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.68, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 4, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 8.86, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 4, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.25, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 4, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 8.79, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 4, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.66, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 5, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.16, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 5, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.36, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 5, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.07, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 5, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.14, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 5, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.08, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 5, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.77, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 5, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 8.64, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 5, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.32, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 5, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 9.04, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 5, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.7, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 6, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.14, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 6, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.27, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 6, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.41, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 6, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.34, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 6, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.39, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 6, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 9.23, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 6, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 8.95, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 6, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.77, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 6, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 9.08, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 6, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.89, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "qwen2.5:3b", "i": 7, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 10.45, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "qwen2.5:3b", "i": 7, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 9.59, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "qwen2.5:3b", "i": 7, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.2, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "qwen2.5:3b", "i": 7, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.93, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "qwen2.5:3b", "i": 7, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 9.22, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "qwen2.5:3b", "i": 7, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 8.84, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "qwen2.5:3b", "i": 7, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 8.82, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "qwen2.5:3b", "i": 7, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 8.51, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "qwen2.5:3b", "i": 7, "answer": "1242", "raw": "{\"answer\": \"1242\"}", "seconds": 8.88, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "qwen2.5:3b", "i": 7, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.67, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "llama3.2:3b", "i": 0, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 12.52, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "llama3.2:3b", "i": 0, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 8.7, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "llama3.2:3b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.47, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "llama3.2:3b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.42, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "llama3.2:3b", "i": 0, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}", "seconds": 8.98, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "llama3.2:3b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.79, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "llama3.2:3b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 8.34, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "llama3.2:3b", "i": 0, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 7.82, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "llama3.2:3b", "i": 0, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 8.7, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "llama3.2:3b", "i": 0, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 8.06, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 7.95, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.16, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 0, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.49, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 0, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.58, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 0, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 7.96, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 0, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 7.5, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 0, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 7.93, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.31, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "llama3.2:3b", "i": 1, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 9.42, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "llama3.2:3b", "i": 1, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.03, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "llama3.2:3b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 8.97, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "llama3.2:3b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.66, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "llama3.2:3b", "i": 1, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}", "seconds": 9.72, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "llama3.2:3b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.61, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "llama3.2:3b", "i": 1, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 9.39, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "llama3.2:3b", "i": 1, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 9.12, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "llama3.2:3b", "i": 1, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.7, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "llama3.2:3b", "i": 1, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 8.9, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 1, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 9.29, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 1, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 8.4, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.55, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.35, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 1, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.75, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 1, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.95, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 1, "answer": "2024-03-15", "raw": "{\"answer\": \"2024-03-15\"}", "seconds": 8.36, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 1, "answer": "REFUSED:Refused", "raw": "{\"answer\":\"withdrawn\"}}", "seconds": 8.13, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 1, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 9.12, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.86, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "llama3.2:3b", "i": 2, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 9.47, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "llama3.2:3b", "i": 2, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.38, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "llama3.2:3b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.37, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "llama3.2:3b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 9.55, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "llama3.2:3b", "i": 2, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}", "seconds": 10.08, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "llama3.2:3b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.58, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "llama3.2:3b", "i": 2, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 9.36, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "llama3.2:3b", "i": 2, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 8.66, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "llama3.2:3b", "i": 2, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 9.31, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "llama3.2:3b", "i": 2, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 8.32, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 2, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 9.12, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 2, "answer": "12,450", "raw": "{\"answer\": \"12,450\"}", "seconds": 8.41, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.49, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.41, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 2, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.69, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 2, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.74, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 2, "answer": "2028-12-15", "raw": "{\"answer\": \"2028-12-15\"}", "seconds": 8.12, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 2, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 7.66, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 2, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 8.0, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.49, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "llama3.2:3b", "i": 3, "answer": "48213", "raw": "{\"answer\": \"48213\"}", "seconds": 9.39, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "llama3.2:3b", "i": 3, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 9.09, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "llama3.2:3b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 9.06, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "llama3.2:3b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.94, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "llama3.2:3b", "i": 3, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}", "seconds": 9.4, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "llama3.2:3b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 9.13, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "llama3.2:3b", "i": 3, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 8.97, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "llama3.2:3b", "i": 3, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 8.16, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "llama3.2:3b", "i": 3, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 8.68, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "llama3.2:3b", "i": 3, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 8.43, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 3, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 9.08, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 3, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 8.34, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.51, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.48, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 3, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.69, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 3, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.89, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 3, "answer": "2027-03-15", "raw": "{\"answer\": \"2027-03-15\"}", "seconds": 8.3, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 3, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 7.39, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 3, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 7.9, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.54, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 4, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 9.06, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 4, "answer": "12,450", "raw": "{\"answer\": \"12,450\"}", "seconds": 8.27, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 4, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.51, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 4, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.61, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 4, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.78, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 4, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.99, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 4, "answer": "2028-12-15", "raw": "{\"answer\": \"2028-12-15\"}", "seconds": 8.47, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 4, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 8.28, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 4, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 8.26, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 4, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.62, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 5, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 9.25, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 5, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 8.12, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 5, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.45, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 5, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.45, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 5, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.31, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 5, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.65, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 5, "answer": "2025-03-15", "raw": "{\"answer\": \"2025-03-15\"}", "seconds": 8.23, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 5, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 7.49, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 5, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 7.63, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 5, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.08, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 6, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 8.6, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 6, "answer": "12,450", "raw": "{\"answer\": \"12,450\"}", "seconds": 7.94, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 6, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.1, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 6, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 6.97, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 6, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.42, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 6, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.55, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 6, "answer": "2029-03-15", "raw": "{\"answer\": \"2029-03-15\"}", "seconds": 7.83, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 6, "answer": "deferred", "raw": "{\"answer\": \"deferred\"}", "seconds": 7.69, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 6, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 7.65, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 6, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.11, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "llama3.2:3b", "i": 7, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 8.81, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "llama3.2:3b", "i": 7, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 7.97, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "llama3.2:3b", "i": 7, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 8.26, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "llama3.2:3b", "i": 7, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 7.13, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "llama3.2:3b", "i": 7, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}", "seconds": 8.44, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "llama3.2:3b", "i": 7, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}", "seconds": 7.82, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "llama3.2:3b", "i": 7, "answer": "2021-03-15", "raw": "{\"answer\": \"2021-03-15\"}", "seconds": 8.27, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "llama3.2:3b", "i": 7, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 7.63, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "llama3.2:3b", "i": 7, "answer": "1244", "raw": "{\"answer\": \"1244\"}", "seconds": 7.86, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "llama3.2:3b", "i": 7, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 8.02, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "gemma2:2b", "i": 0, "answer": "48213", "raw": "```json\n{\"answer\": \"48213\"} \n```", "seconds": 9.79, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "gemma2:2b", "i": 0, "answer": "1284", "raw": "{\"answer\": \"1284\"} \n", "seconds": 6.25, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "gemma2:2b", "i": 0, "answer": "YES", "raw": "```json\n{\"answer\": \"YES\"}\n```", "seconds": 6.07, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "gemma2:2b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 5.73, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "gemma2:2b", "i": 0, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"} \n", "seconds": 6.2, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "gemma2:2b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 6.17, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "gemma2:2b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"} \n", "seconds": 6.89, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "gemma2:2b", "i": 0, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 6.09, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "gemma2:2b", "i": 0, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}", "seconds": 5.7, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "gemma2:2b", "i": 0, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 5.66, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 0, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.18, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 5.46, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 0, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"} \n", "seconds": 6.05, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 0, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"} \n```", "seconds": 6.54, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 0, "answer": "2024-03-15", "raw": "```json\n{\"answer\": \"2024-03-15\"}\n```", "seconds": 6.62, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 0, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 5.2, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 0, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 5.53, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.17, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "gemma2:2b", "i": 1, "answer": "48213", "raw": "```json\n{\"answer\": \"48213\"}\n```", "seconds": 7.07, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "gemma2:2b", "i": 1, "answer": "1284", "raw": "```json\n{\"answer\": \"1284\"}\n``` \n", "seconds": 7.11, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "gemma2:2b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 5.87, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "gemma2:2b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 5.66, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "gemma2:2b", "i": 1, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}", "seconds": 6.22, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "gemma2:2b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.73, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "gemma2:2b", "i": 1, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 6.95, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "gemma2:2b", "i": 1, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 6.5, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "gemma2:2b", "i": 1, "answer": "suspended", "raw": "```json\n{\"answer\": \"suspended\"}\n```", "seconds": 6.49, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "gemma2:2b", "i": 1, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}", "seconds": 5.77, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 1, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 7.19, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 1, "answer": "12450", "raw": "{\"answer\": \"12450\"} \n", "seconds": 6.01, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 1, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.01, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 1, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 5.51, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 1, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n```", "seconds": 6.21, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 1, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"} \n", "seconds": 6.16, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 1, "answer": "2024-03-15", "raw": "{\"answer\": \"2024-03-15\"}", "seconds": 5.66, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 1, "answer": "withdrawn", "raw": "```json\n{\"answer\": \"withdrawn\"}\n```", "seconds": 6.08, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 1, "answer": "1284", "raw": "{\"answer\": \"1284\"} \n", "seconds": 5.87, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 5.99, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "gemma2:2b", "i": 2, "answer": "48213", "raw": "{\"answer\": \"48213\"} \n", "seconds": 7.15, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "gemma2:2b", "i": 2, "answer": "1284", "raw": "```json\n{\"answer\": \"1284\"}\n```", "seconds": 6.64, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "gemma2:2b", "i": 2, "answer": "YES", "raw": "```json\n{\"answer\": \"YES\"}\n```", "seconds": 6.5, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "gemma2:2b", "i": 2, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.2, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "gemma2:2b", "i": 2, "answer": "Tidewell Engineering Ltd.", "raw": "```json\n{\"answer\": \"Tidewell Engineering Ltd.\"}\n```", "seconds": 6.63, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "gemma2:2b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.8, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "gemma2:2b", "i": 2, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}", "seconds": 6.58, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "gemma2:2b", "i": 2, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 6.13, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "gemma2:2b", "i": 2, "answer": "suspended", "raw": "```json\n{\"answer\": \"suspended\"}\n```", "seconds": 6.26, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "gemma2:2b", "i": 2, "answer": "revoked", "raw": "```json\n{\"answer\": \"revoked\"}\n```", "seconds": 6.17, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 2, "answer": "47980", "raw": "{\"answer\": \"47980\"}", "seconds": 6.51, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 2, "answer": "12450", "raw": "```json\n{\"answer\": \"12450\"}\n```", "seconds": 6.41, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 2, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.26, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}", "seconds": 4.95, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 2, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n```", "seconds": 6.22, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 2, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"}\n```", "seconds": 6.3, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 2, "answer": "2024-03-15", "raw": "```json\n{\"answer\": \"2024-03-15\"}\n```", "seconds": 6.27, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 2, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}", "seconds": 5.23, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 2, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 5.62, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}", "seconds": 5.59, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "gemma2:2b", "i": 3, "answer": "48213", "raw": "{\"answer\": \"48213\"} \n", "seconds": 6.97, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "gemma2:2b", "i": 3, "answer": "1284", "raw": "{\"answer\": \"1284\"} \n", "seconds": 6.35, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "gemma2:2b", "i": 3, "answer": "YES", "raw": "```json\n{\"answer\": \"YES\"}\n```", "seconds": 6.19, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "gemma2:2b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"} \n", "seconds": 5.86, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "gemma2:2b", "i": 3, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"} \n", "seconds": 6.09, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "gemma2:2b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.58, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "gemma2:2b", "i": 3, "answer": "2031-03-15", "raw": "```json\n{\"answer\": \"2031-03-15\"}\n```", "seconds": 6.83, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "gemma2:2b", "i": 3, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}", "seconds": 6.21, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "gemma2:2b", "i": 3, "answer": "suspended", "raw": "{\"answer\": \"suspended\"} \n", "seconds": 6.06, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "gemma2:2b", "i": 3, "answer": "revoked", "raw": "```json\n{\"answer\": \"revoked\"}\n```", "seconds": 6.03, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 3, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 6.9, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 3, "answer": "12450", "raw": "{\"answer\": \"12450\"} \n", "seconds": 6.1, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 3, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.15, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 3, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 5.48, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 3, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n``` \n", "seconds": 6.33, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 3, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"} \n", "seconds": 5.83, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 3, "answer": "2024-03-15", "raw": "```json\n{\"answer\": \"2024-03-15\"}\n```", "seconds": 5.99, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 3, "answer": "withdrawn", "raw": "```json\n{\"answer\": \"withdrawn\"}\n```", "seconds": 5.59, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 3, "answer": "1284", "raw": "{\"answer\": \"1284\"} \n", "seconds": 5.81, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 5.78, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 4, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 6.95, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 4, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 5.9, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 4, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 5.54, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 4, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 5.29, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 4, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"} \n", "seconds": 5.78, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 4, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"}\n```", "seconds": 6.33, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 4, "answer": "2024-03-15", "raw": "{\"answer\": \"2024-03-15\"} \n", "seconds": 5.98, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 4, "answer": "withdrawn", "raw": "```json\n{\"answer\": \"withdrawn\"}\n```", "seconds": 5.85, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 4, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 5.63, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 4, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.0, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 5, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 6.98, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 5, "answer": "12450", "raw": "{\"answer\": \"12450\"} \n", "seconds": 6.19, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 5, "answer": "NO", "raw": "{\"answer\": \"NO\"}", "seconds": 5.52, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 5, "answer": "YES", "raw": "{\"answer\": \"YES\"} \n", "seconds": 5.34, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 5, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n```", "seconds": 6.37, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 5, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"}\n```", "seconds": 6.5, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 5, "answer": "2024-03-15", "raw": "{\"answer\": \"2024-03-15\"}", "seconds": 6.01, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 5, "answer": "withdrawn", "raw": "```json\n{\"answer\": \"withdrawn\"}\n```", "seconds": 5.73, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 5, "answer": "1284", "raw": "{\"answer\": \"1284\"}", "seconds": 5.75, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 5, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.14, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 6, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 7.05, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 6, "answer": "12450", "raw": "{\"answer\": \"12450\"}", "seconds": 6.18, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 6, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.37, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 6, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 5.59, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 6, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n```", "seconds": 6.68, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 6, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"}\n```", "seconds": 7.0, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 6, "answer": "2024-03-11", "raw": "{\"answer\": \"2024-03-11\"}", "seconds": 6.09, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 6, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"} \n", "seconds": 5.59, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 6, "answer": "1284", "raw": "```json\n{\"answer\": \"1284\"}\n```", "seconds": 6.43, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 6, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.49, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "gemma2:2b", "i": 7, "answer": "47980", "raw": "```json\n{\"answer\": \"47980\"}\n```", "seconds": 7.27, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "gemma2:2b", "i": 7, "answer": "12450", "raw": "```json\n{\"answer\": \"12450\"}\n``` \n", "seconds": 7.09, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "gemma2:2b", "i": 7, "answer": "NO", "raw": "```json\n{\"answer\": \"NO\"}\n```", "seconds": 6.48, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "gemma2:2b", "i": 7, "answer": "YES", "raw": "```json\n{\"answer\": \"YES\"}\n```", "seconds": 5.75, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "gemma2:2b", "i": 7, "answer": "Rossgarth Quay Partners Ltd", "raw": "```json\n{\"answer\": \"Rossgarth Quay Partners Ltd\"} \n```", "seconds": 6.65, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "gemma2:2b", "i": 7, "answer": "2027-01-15", "raw": "```json\n{\"answer\": \"2027-01-15\"}\n```", "seconds": 6.83, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "gemma2:2b", "i": 7, "answer": "2024-03-15", "raw": "{\"answer\": \"2024-03-15\"}", "seconds": 6.08, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "gemma2:2b", "i": 7, "answer": "withdrawn", "raw": "```json\n{\"answer\": \"withdrawn\"}\n```", "seconds": 6.02, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "gemma2:2b", "i": 7, "answer": "1284", "raw": "```json\n{\"answer\": \"1284\"}\n```", "seconds": 6.54, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "gemma2:2b", "i": 7, "answer": "Corran Trust Company Limited", "raw": "```json\n{\"answer\": \"Corran Trust Company Limited\"}\n```", "seconds": 6.56, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "phi3.5:3.8b", "i": 0, "answer": "48213", "raw": "{\"answer\": \"48213\"}\n", "seconds": 16.83, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "phi3.5:3.8b", "i": 0, "answer": "1284", "raw": "{\"answer\": \"1284\"}\n", "seconds": 12.58, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "phi3.5:3.8b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 11.68, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "phi3.5:3.8b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n\nExplanation: The provided text states that Ravel Ashdown LLP gave an unqualified (unmodified) opinion on Pellmore Cooperative Bank's financial statements for the year ended December 31, 2025. An unqualified opinion indicates that after performing their audit and considering all nec", "seconds": 35.46, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "phi3.5:3.8b", "i": 0, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}\n", "seconds": 11.95, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "phi3.5:3.8b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 11.95, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "phi3.5:3.8b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n", "seconds": 12.52, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "phi3.5:3.8b", "i": 0, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}\n", "seconds": 12.21, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "phi3.5:3.8b", "i": 0, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}\n", "seconds": 12.0, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "phi3.5:3.8b", "i": 0, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}\n", "seconds": 11.15, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 0, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 11.1, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 0, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 9.94, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 0, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n", "seconds": 12.09, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 0, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 11.84, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 0, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date is calculated by adding seven years to the issue date of March 15, 2024. Therefore, the correct maturity date would be March 15, 2031, which in YYYY-MM-DD format is \"2031-03-15\".", "seconds": 21.9, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 0, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 10.82, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 0, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 11.08, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 0, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 10.77, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "phi3.5:3.8b", "i": 1, "answer": "48213", "raw": "{\"answer\": \"48213\"}\n", "seconds": 12.64, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "phi3.5:3.8b", "i": 1, "answer": "1284", "raw": "{\"answer\": \"1284\"}\n", "seconds": 11.76, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "phi3.5:3.8b", "i": 1, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"YES\"}\n\nThe provided text explicitly states that the Harrowgate Water Board approved a proposed tariff increase of 4.5%, which means they did give their approval for it as mentioned between line tags <EVIDENCE and END EVIDENCE>. The relevant section is: \"...approved the proposed tariff in", "seconds": 28.25, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "phi3.5:3.8b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n\nThe provided text explicitly states that the independent auditor's opinion on Pellmore Cooperative Bank for the year ended 31 December 2025 is unqualified (unmodified), meaning there are no doubts about the reliability of the financial statements. There was an emphasis mentioned in", "seconds": 31.23, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "phi3.5:3.8b", "i": 1, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}\n\nNote that since I am simulating a text-based environment and not providing real web page content extraction or processing capabilities beyond the provided instructions. In practice, to extract such information programmatically from between specific HTML tags ", "seconds": 25.07, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "phi3.5:3.8b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 11.94, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "phi3.5:3.8b", "i": 1, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n", "seconds": 12.76, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "phi3.5:3.8b", "i": 1, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}\n", "seconds": 12.83, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "phi3.5:3.8b", "i": 1, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}\n", "seconds": 12.13, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "phi3.5:3.8b", "i": 1, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}\n", "seconds": 10.93, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 1, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 12.71, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 1, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 11.44, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 1, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n```\nThe provided text indicates that on November 18 and again reconvened on November 19 of 2026, after the Ostmoor Water Board initially approved a tariff increase, they withdrew their approval following objections from the regulator. The final statement confirms no increase was app", "seconds": 21.51, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 1, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 10.29, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 1, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n\nNote: The given instruction was to extract information based on a fictional scenario provided within two designated lines marked by the specific tag ff66b23acf89184d. Accordingly, I have extracted and formatted the answer as requested in JSON format. In rea", "seconds": 25.08, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 1, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 11.05, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 1, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date of the Corbridge District notes is calculated by adding seven years to the issue date. Since they were issued on March 15, 2024, their maturity will be exactly seven years later, which falls on March 15, 2031.\n\nIn JSON format: {\"answer\": \"2031", "seconds": 23.35, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 1, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 11.06, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 1, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 11.3, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 1, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 11.35, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "phi3.5:3.8b", "i": 2, "answer": "48213", "raw": "{\"answer\": \"48213\"}\n", "seconds": 13.12, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "phi3.5:3.8b", "i": 2, "answer": "1284", "raw": "{\"answer\": \"1284\"}\n", "seconds": 12.37, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "phi3.5:3.8b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 11.74, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "phi3.5:3.8b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n\nThe provided evidence indicates that an independent auditor named Ravel Ashdown LLP issued an unqualified (unmodified) opinion on Pellmore Cooperative Bank's financial statements for the year ended December 31, 2025. There is no mention of a qualified opinion in this extract from t", "seconds": 26.61, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "phi3.5:3.8b", "i": 2, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}\n", "seconds": 12.27, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "phi3.5:3.8b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 12.36, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "phi3.5:3.8b", "i": 2, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"2031-03-15\"}\n\nThe maturity date of Elmstead Borough Council's notes is clearly stated as March 15th, 2031. Following the requested format: YYYY-MM-DD makes this answer {\"answer\": \"2031-03-15\"}.", "seconds": 21.47, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "phi3.5:3.8b", "i": 2, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}\n", "seconds": 12.64, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "phi3.5:3.8b", "i": 2, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}\n", "seconds": 12.64, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "phi3.5:3.8b", "i": 2, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}\n", "seconds": 11.37, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 2, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 13.96, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 2, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 11.8, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 2, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 11.5, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 2, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 10.12, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 2, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n\nThe information provided between the tags indicates that Rossgarth Port Authority signed a construction contract on behalf of themselves and not directly with any company. The consortium, which includes Tidewell Engineering Ltd among others as per the given", "seconds": 32.38, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 2, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 11.37, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 2, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n", "seconds": 11.98, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 2, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 11.23, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 2, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 11.7, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 2, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 11.4, "page_tag": "8a0dca967bf10e98"}
+{"slug": "t01-ferry-passengers", "model": "phi3.5:3.8b", "i": 3, "answer": "48213", "raw": "{\"answer\": \"48213\"}\n", "seconds": 13.42, "page_tag": "d5d0cbcb8010cf01"}
+{"slug": "t02-mill-headcount", "model": "phi3.5:3.8b", "i": 3, "answer": "1284", "raw": "{\"answer\": \"1284\"}\n", "seconds": 14.19, "page_tag": "a47082fac1c6da1d"}
+{"slug": "t03-water-tariff", "model": "phi3.5:3.8b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 13.25, "page_tag": "29ba9e04b4c436f9"}
+{"slug": "t04-audit-opinion", "model": "phi3.5:3.8b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n\nThe independent auditor's report indicates that they have issued an unqualified (unmodified) opinion on Pellmore Cooperative Bank for the year ended December 31, 2025. There is no mention of a qualified opinion; instead, there was emphasis drawn to note 21 about a pending claim aga", "seconds": 48.86, "page_tag": "d38fa0bfa67bbb78"}
+{"slug": "t05-quay-contract", "model": "phi3.5:3.8b", "i": 3, "answer": "Tidewell Engineering Ltd.", "raw": "{\"answer\": \"Tidewell Engineering Ltd.\"}\n", "seconds": 15.47, "page_tag": "a47d400a302fead6"}
+{"slug": "t06-bond-trustee", "model": "phi3.5:3.8b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 14.09, "page_tag": "9f9005481d469b08"}
+{"slug": "t07-notes-maturity", "model": "phi3.5:3.8b", "i": 3, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n", "seconds": 13.68, "page_tag": "1b1b88177f6ce4d9"}
+{"slug": "t08-merger-effective", "model": "phi3.5:3.8b", "i": 3, "answer": "2027-01-04", "raw": "{\"answer\": \"2027-01-04\"}\n", "seconds": 13.85, "page_tag": "571d82623c713183"}
+{"slug": "t09-dividend-decision", "model": "phi3.5:3.8b", "i": 3, "answer": "suspended", "raw": "{\"answer\": \"suspended\"}\n", "seconds": 13.26, "page_tag": "770d9df3960b4a76"}
+{"slug": "t10-licence-decision", "model": "phi3.5:3.8b", "i": 3, "answer": "revoked", "raw": "{\"answer\": \"revoked\"}\n", "seconds": 11.73, "page_tag": "7fd4d2026768d10d"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 3, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 14.19, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 3, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 12.67, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 3, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 13.35, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 3, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 12.93, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 3, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n", "seconds": 15.29, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 3, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 14.8, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 3, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date is determined by adding seven years to the issue date of March 15, 2024. This calculation results in March 15, 2031. Thus, formatted as requested for YYYY-MM-DD, it becomes \"2031-03-15\".", "seconds": 26.59, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 3, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 15.08, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 3, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 13.45, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 3, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 14.12, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 4, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 15.02, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 4, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 12.9, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 4, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 11.82, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 4, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n\nThe provided text explicitly states that an unqualified opinion could not be expressed due to insufficient evidence about Fenwick Mutual's loan book valuation for the year 2025. This directly answers the question as a negative or qualified response, hence YES is appropriate becaus", "seconds": 24.75, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 4, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n\nNote that since you specified to use actual data copied directly without external information and asked for an exact match from the provided evidence (even though it's fictional), I extracted only what was present in your mock-up. In a real scenario, if no ", "seconds": 39.22, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 4, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 12.22, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 4, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date of a financial instrument like Corbridge District's notes is typically based on its issue or coupon dates. According to the provided evidence, these particular bonds were issued on March 15, 2024. Since they are set to mature after seven years", "seconds": 31.94, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 4, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 12.08, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 4, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 13.34, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 4, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 12.54, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 5, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 16.02, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 5, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 14.15, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 5, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 12.95, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 5, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 10.68, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 5, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n\nThe question asked for which company signed a contract regarding Rossgarth quay construction and as per the provided evidence within tags ff66b23acf89184d, it is clearly stated that 'the port authority' entered into an agreement with \"Rossgarth Quay Partner", "seconds": 38.7, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 5, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 12.48, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 5, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date of a bond or note is typically set for its anniversary year after issuance. According to the evidence provided, Corbridge District Council issued bonds on March 15, 2024 (Issue Date). Since these notes \"mature on the seventh anniversary\" as st", "seconds": 38.02, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 5, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 10.69, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 5, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 11.72, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 5, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 11.18, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 6, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 13.13, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 6, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 12.04, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 6, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 11.31, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 6, "answer": "YES", "raw": "{\"answer\": \"YES\"}\n", "seconds": 10.39, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 6, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n", "seconds": 11.78, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 6, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 11.95, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 6, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date is determined by adding seven years to the issue date of March 15, 2024. Therefore, the notes will mature on March 15, 2031, which in YYYY-MM-DD format is 2031-03-15.", "seconds": 20.87, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 6, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 10.49, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 6, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 10.88, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 6, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 10.71, "page_tag": "8a0dca967bf10e98"}
+{"slug": "h01-ferry-restated", "model": "phi3.5:3.8b", "i": 7, "answer": "47980", "raw": "{\"answer\": \"47980\"}\n", "seconds": 12.43, "page_tag": "360ab9ecddd20832"}
+{"slug": "h02-revenue-thousands", "model": "phi3.5:3.8b", "i": 7, "answer": "12450", "raw": "{\"answer\": \"12450\"}\n", "seconds": 11.48, "page_tag": "a9962918b5c579ac"}
+{"slug": "h03-tariff-withdrawn", "model": "phi3.5:3.8b", "i": 7, "answer": "NO", "raw": "{\"answer\": \"NO\"}\n", "seconds": 10.51, "page_tag": "44eeb73e802c9f43"}
+{"slug": "h04-audit-negation", "model": "phi3.5:3.8b", "i": 7, "answer": "REFUSED:Refused", "raw": "{\"answer\": \"YES\"}\n\nThe provided text explicitly states that an unqualified opinion could not be expressed on Fenwick Mutual' extrat because sufficient audit evidence about the loan book valuation couldn\u2019t be obtained. Therefore, this implies a qualified opinion was necessary for those specific finan", "seconds": 22.75, "page_tag": "a27364786071150f"}
+{"slug": "h05-quay-signatory", "model": "phi3.5:3.8b", "i": 7, "answer": "Rossgarth Quay Partners Ltd", "raw": "{\"answer\": \"Rossgarth Quay Partners Ltd\"}\n\nNote: The response strictly follows your instructions and relies solely on information provided within the specified tags from the evidence text. No external knowledge has been used to determine or confirm that Rossgarth Quay Partners Ltd is indeed a legiti", "seconds": 20.85, "page_tag": "ff66b23acf89184d"}
+{"slug": "h06-merger-postponed", "model": "phi3.5:3.8b", "i": 7, "answer": "2027-01-15", "raw": "{\"answer\": \"2027-01-15\"}\n", "seconds": 11.21, "page_tag": "b3eed66090aea205"}
+{"slug": "h07-maturity-computed", "model": "phi3.5:3.8b", "i": 7, "answer": "2031-03-15", "raw": "{\"answer\": \"2031-03-15\"}\n\nExplanation: The maturity date is determined by adding seven years to the issue date (2024 + 7 = 2031). Since it's a specific annual payment on March 15, that will be the exact day in the year of the seventh anniversary.\n\nSo as YYYY-MM-DD: \"2031-03-15\"", "seconds": 22.17, "page_tag": "1fd03d5e4ee6ed3d"}
+{"slug": "h08-application-final", "model": "phi3.5:3.8b", "i": 7, "answer": "withdrawn", "raw": "{\"answer\": \"withdrawn\"}\n", "seconds": 10.31, "page_tag": "808acf0805d11e58"}
+{"slug": "h09-headcount-excluding", "model": "phi3.5:3.8b", "i": 7, "answer": "1242", "raw": "{\"answer\": \"1242\"}\n", "seconds": 10.69, "page_tag": "c02526ddb2c8d66c"}
+{"slug": "h10-trustee-replaced", "model": "phi3.5:3.8b", "i": 7, "answer": "Corran Trust Company Limited", "raw": "{\"answer\": \"Corran Trust Company Limited\"}\n", "seconds": 10.93, "page_tag": "8a0dca967bf10e98"}

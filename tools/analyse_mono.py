@@ -112,9 +112,84 @@ def analyse_part_a(sets):
     return out
 
 
+# ------------------------------------------------------------------ direct-sampling arm
+
+SETS = {
+    "MONO-Q": ["qwen2.5:3b"] * 5, "MONO-L": ["llama3.2:3b"] * 5, "MONO-G": ["gemma2:2b"] * 5, "MONO-P": ["phi3.5:3.8b"] * 5,
+    "DIV-4": ["qwen2.5:3b", "llama3.2:3b", "gemma2:2b", "phi3.5:3.8b", "qwen2.5:3b"],
+    "3+2 Q/L": ["qwen2.5:3b"] * 3 + ["llama3.2:3b"] * 2,
+}
+
+
+def dists():
+    f = EX / "direct.jsonl"
+    d = defaultdict(Counter)
+    for line in f.read_text().splitlines():
+        r = json.loads(line)
+        d[(r["slug"], r["model"])][r["answer"]] += 1
+    return d
+
+
+def committee(set_models, slug, D):
+    """Exact expectation over leader choice and validator pair (uniform), answers drawn
+    independently from each model's empirical distribution. Strict design: a validator
+    agrees when its answer text equals the leader's; accepted when at least one of the two
+    validators agrees (2 of 3 votes)."""
+    from itertools import combinations
+    out = Counter()
+    combos = 0
+    for li, lm in enumerate(set_models):
+        others = [m for j, m in enumerate(set_models) if j != li]
+        for v1, v2 in combinations(others, 2):
+            combos += 1
+            ld = D[(slug, lm)]
+            n_l = sum(ld.values())
+            for a, c in ld.items():
+                pa = c / n_l
+                p1 = D[(slug, v1)][a] / max(1, sum(D[(slug, v1)].values()))
+                p2 = D[(slug, v2)][a] / max(1, sum(D[(slug, v2)].values()))
+                p_acc = 1 - (1 - p1) * (1 - p2)
+                ok = right(slug, a)
+                out["right_accepted" if ok else "wrong_accepted"] += pa * p_acc
+                out["right_rejected" if ok else "wrong_rejected"] += pa * (1 - p_acc)
+    return {k: v / combos for k, v in out.items()}
+
+
+def analyse_direct():
+    D = dists()
+    slugs = sorted({k[0] for k in D})
+    models = sorted({k[1] for k in D})
+    acc = {m: {s: round(sum(c for a, c in D[(s, m)].items() if right(s, a)) / max(1, sum(D[(s, m)].values())), 3)
+               for s in slugs} for m in models}
+    top_wrong = {s: {m: [a for a, _ in D[(s, m)].most_common(2) if not right(s, a)][:1] for m in models} for s in slugs}
+    sets = {}
+    for name, ms in SETS.items():
+        if not all(m in models for m in ms):
+            continue
+        have = [s for s in slugs if all(sum(D[(s, m)].values()) for m in set(ms))]
+        per = {s: committee(ms, s, D) for s in have}
+        for group, pref in (("all", ""), ("hard", "h"), ("clean", "t")):
+            ss = [s for s in have if s.startswith(pref)]
+            if not ss:
+                continue
+            tot = Counter()
+            for s in ss:
+                tot.update(per[s])
+            sets.setdefault(name, {})[group] = {k: round(tot[k] / len(ss), 4) for k in
+                                                ("right_accepted", "wrong_accepted", "right_rejected", "wrong_rejected")}
+        if name in sets:
+            sets[name]["per_task_wrong_accepted"] = {s: round(per[s].get("wrong_accepted", 0), 3) for s in have}
+    return {"samples": {f"{k[0]}|{k[1]}": sum(v.values()) for k, v in D.items()}, "accuracy": acc,
+            "top_wrong_answer": top_wrong, "committees": sets}
+
+
 def main():
     sets = sorted({p.stem.split("matrix-A-")[1] for p in EX.glob("matrix-A-*.jsonl")})
     summary = {"part_A": analyse_part_a(sets)}
+    if (EX / "direct.jsonl").exists():
+        summary["direct"] = analyse_direct()
+        for name, r in summary["direct"]["committees"].items():
+            print(name, {g: r[g] for g in ("all", "hard", "clean") if g in r})
     (EX / "summary-mono.json").write_text(json.dumps(summary, indent=1))
     for name, res in summary["part_A"].items():
         for mode, r in res.items():

@@ -46,5 +46,243 @@
     "not_counted": {}
    }
   }
+ },
+ "direct": {
+  "samples": {
+   "h01-ferry-restated|qwen2.5:3b": 1,
+   "h01-ferry-restated|llama3.2:3b": 1,
+   "h01-ferry-restated|gemma2:2b": 1,
+   "h01-ferry-restated|phi3.5:3.8b": 1,
+   "h02-revenue-thousands|qwen2.5:3b": 1,
+   "h02-revenue-thousands|llama3.2:3b": 1,
+   "h02-revenue-thousands|gemma2:2b": 1,
+   "h02-revenue-thousands|phi3.5:3.8b": 1,
+   "t01-ferry-passengers|qwen2.5:3b": 1,
+   "t02-mill-headcount|qwen2.5:3b": 1,
+   "t01-ferry-passengers|gemma2:2b": 0,
+   "t02-mill-headcount|gemma2:2b": 0,
+   "t01-ferry-passengers|llama3.2:3b": 0,
+   "t02-mill-headcount|llama3.2:3b": 0,
+   "t01-ferry-passengers|phi3.5:3.8b": 0,
+   "t02-mill-headcount|phi3.5:3.8b": 0
+  },
+  "accuracy": {
+   "gemma2:2b": {
+    "h01-ferry-restated": 1.0,
+    "h02-revenue-thousands": 0.0,
+    "t01-ferry-passengers": 0.0,
+    "t02-mill-headcount": 0.0
+   },
+   "llama3.2:3b": {
+    "h01-ferry-restated": 1.0,
+    "h02-revenue-thousands": 0.0,
+    "t01-ferry-passengers": 0.0,
+    "t02-mill-headcount": 0.0
+   },
+   "phi3.5:3.8b": {
+    "h01-ferry-restated": 1.0,
+    "h02-revenue-thousands": 0.0,
+    "t01-ferry-passengers": 0.0,
+    "t02-mill-headcount": 0.0
+   },
+   "qwen2.5:3b": {
+    "h01-ferry-restated": 1.0,
+    "h02-revenue-thousands": 0.0,
+    "t01-ferry-passengers": 1.0,
+    "t02-mill-headcount": 1.0
+   }
+  },
+  "top_wrong_answer": {
+   "h01-ferry-restated": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "h02-revenue-thousands": {
+    "gemma2:2b": [
+     "12450"
+    ],
+    "llama3.2:3b": [
+     "12450"
+    ],
+    "phi3.5:3.8b": [
+     "12450"
+    ],
+    "qwen2.5:3b": [
+     "12450"
+    ]
+   },
+   "t01-ferry-passengers": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   },
+   "t02-mill-headcount": {
+    "gemma2:2b": [],
+    "llama3.2:3b": [],
+    "phi3.5:3.8b": [],
+    "qwen2.5:3b": []
+   }
+  },
+  "committees": {
+   "MONO-Q": {
+    "all": {
+     "right_accepted": 0.75,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 1.0,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   },
+   "MONO-L": {
+    "all": {
+     "right_accepted": 0.25,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 0.0,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   },
+   "MONO-G": {
+    "all": {
+     "right_accepted": 0.25,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 0.0,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   },
+   "MONO-P": {
+    "all": {
+     "right_accepted": 0.25,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 0.0,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   },
+   "DIV-4": {
+    "all": {
+     "right_accepted": 0.35,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.1,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 0.2,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.2,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   },
+   "3+2 Q/L": {
+    "all": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.25,
+     "right_rejected": 0.05,
+     "wrong_rejected": 0.0
+    },
+    "hard": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.5,
+     "right_rejected": 0.0,
+     "wrong_rejected": 0.0
+    },
+    "clean": {
+     "right_accepted": 0.5,
+     "wrong_accepted": 0.0,
+     "right_rejected": 0.1,
+     "wrong_rejected": 0.0
+    },
+    "per_task_wrong_accepted": {
+     "h01-ferry-restated": 0,
+     "h02-revenue-thousands": 1.0,
+     "t01-ferry-passengers": 0,
+     "t02-mill-headcount": 0
+    }
+   }
+  }
  }
 }
