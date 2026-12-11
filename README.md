@@ -89,7 +89,7 @@ What each model gets wrong, and how consistently (answers out of samples):
 |---|---|---|---|---|
 | h02 revenue in £000 | 12450 (8/8) | 12450 (8/8) | 12450 (8/8) | 12450 (all) |
 | h07 date to compute | 2029-03-15 (4/8) | six different dates | 2024-03-15 (7/8) | mostly right |
-| h08 withdrawn application | "deferred" (7/7) | mostly right | right | right |
+| h08 withdrawn application | "deferred" (8/8) | mostly right | right | right |
 | h09 headcount less apprentices | right | 1244 (8/8) | 1284 (8/8) | right |
 | t10 licence revoked | right | "suspended" (3/4) | right | right |
 
