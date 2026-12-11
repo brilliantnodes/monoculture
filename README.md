@@ -140,7 +140,30 @@ dashboard could then show the coefficient and warn when it drops.
 
 ## 5. Provider outage and Studio's silent fallback
 
-OUTAGE_SECTION
+We pointed some validators at a provider that does not exist (`dead:` in
+tools/validators.py) and sent honest transactions on two clean pages, three trials each.
+
+| Validators whose provider is down | Transactions decided | Votes cast by a "down" validator | Model that actually answered |
+|---|---|---|---|
+| 1 of 5 (one Qwen) | 6 of 6 accepted (plus 1 attempt Studio resent) | 2 | Gemma, every time |
+| 2 of 5 (one Qwen, the Llama) | 6 of 6 accepted (plus 1 resent) | 8 (one as leader) | Gemma for the Qwen, Phi for the Llama |
+| 5 of 5 (all Qwen, one provider) | 0 of 14 attempts: every one cancelled, no leader result (we stopped the cell there) | 0 | none |
+
+Two findings:
+
+- **One provider for everyone is a single point of failure.** When the only provider
+  is down, the network decides nothing.
+- **Studio hides a partial outage by borrowing models.** Each validator has a fixed
+  fallback, another validator's model (`fallback_llm_id` in Studio's validator manager).
+  When its provider fails, its vote is cast by that other model, while the receipt still
+  lists the validator under its own model (the `llm` usage and `fallback_model` fields
+  show the truth). Transactions keep flowing, so an operator sees nothing wrong, but the
+  committee has quietly lost a model family: in the 2-of-5 cell, the "Qwen" vote was
+  really Gemma's, so Gemma held two of the votes it appeared to hold one of. That is
+  exactly the concentration section 3 shows to be dangerous.
+
+What we did not test: how a production node's own fallback list behaves (that is set by
+each operator in GenVM's LLM configuration), and an outage on Bradbury or Clarke.
 
 ## 6. Recommendations
 
