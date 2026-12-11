@@ -6,8 +6,7 @@ Design, written before the main run. Brilliant Nodes, for the GenLayer portal
 ## Question
 
 Optimistic Democracy assumes validators judge independently. On a real network many
-validators may use the same model or the same provider (our own Clarke node uses one
-provider, Pearl). We measure what that does:
+validators may use the same model or the same provider. We measure what that does:
 
 1. **Correlated error.** With an honest leader, how often does a wrong answer reach
    ACCEPTED, and how often is a right answer rejected, when the committee runs one

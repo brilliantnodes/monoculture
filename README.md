@@ -37,8 +37,8 @@ one leader proposes, the validators re-do the work with their own model and vote
 leader's model misreads a page, a validator running a *different* model will often read
 it right and vote no. A validator running the *same* model will often misread it the same
 way and vote yes. So the network's protection against wrong answers depends on how many
-different models sit in each committee, and nobody publishes that number. Our own
-validator on Clarke uses one provider (Pearl). We measured the effect.
+different models sit in each committee, and nobody publishes that number. We
+measured the effect.
 
 ## 2. Setup
 
