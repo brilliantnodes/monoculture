@@ -1,7 +1,6 @@
 # Monoculture: what happens to GenLayer consensus when validators share a model
 
-Design, written before the main run. Brilliant Nodes, for the GenLayer portal
-(Validator track, Research & Analysis). Fork of our Liar Leader harness.
+Design, written before the main run. Brilliant Nodes. Fork of our Liar Leader harness.
 
 ## Question
 
