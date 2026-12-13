@@ -3,8 +3,7 @@
 **What happens to GenLayer consensus when validators share a model?**
 
 A measured study of correlated model error in Optimistic Democracy, with an open
-harness anyone can rerun. Brilliant Nodes, for the GenLayer portal (Validator track,
-Research & Analysis).
+harness anyone can rerun. By Brilliant Nodes.
 
 - Design, committed before the run: [DESIGN.md](DESIGN.md) (with a dated addendum, also
   committed before any result of the arms it adds)
